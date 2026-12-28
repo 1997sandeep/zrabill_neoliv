@@ -1,0 +1,4 @@
+@EndUserText.label: 'service defination for PO approval'
+define service ZSD_PO_APPROVAL {
+  expose ZPO_APROVAL_CDS;
+}

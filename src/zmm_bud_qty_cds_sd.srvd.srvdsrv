@@ -1,0 +1,6 @@
+@EndUserText.label: 'Budget Qty vali Service Defi'
+define service ZMM_BUD_QTY_CDS_SD {
+  expose zmm_bud_qty_CDS;
+  expose ZMM_PROJECT_F4;
+  expose ZMM_PROJ_PLANT_F4;
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Payment Abstract-Maintain Approval level",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Abstract-Maintain Approval level"
+  },
+  "ui5AppDetails": {
+    "appId": "zpayabsappr.zmmpayabsappr"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0C293D882FE46977A8D7D14C9F1FF3DFE384831D_TM",
+    "semanticObject": "zsopayabsappr",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0C293D882FE46977A8D7D14C9F1FF3DFE384831D_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Abstract-Maintain Approval level",
+        "subtitle": "Payment Abstract-Maintain Approval level"
+      }
+    }
+  ]
+}

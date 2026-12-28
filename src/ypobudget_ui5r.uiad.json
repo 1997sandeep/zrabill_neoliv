@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "PO Budget Quantity",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PO Budget Quantity"
+  },
+  "ui5AppDetails": {
+    "appId": "com.zpobudqty"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0029DFDCB349D6BA04BC81D69B9F59CF0385D4E2_TM",
+    "semanticObject": "PoBudget",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0029DFDCB349D6BA04BC81D69B9F59CF0385D4E2_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PO Budget Quantity",
+        "subtitle": "Budget"
+      }
+    }
+  ]
+}

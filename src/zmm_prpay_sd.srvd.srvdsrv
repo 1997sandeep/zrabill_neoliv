@@ -1,0 +1,10 @@
+@EndUserText.label: 'Service Definition -PR to PAY Report'
+define service ZMM_PRPAY_SD {
+  expose ZMM_PRPAY_REPORT;
+  expose ZMM_POPAY_REP1;
+  expose ZMM_POPAY_plant_F4;
+  expose ZMM_POPAY_F4;
+  expose zstandrad_popr_report;
+  expose zmm_popr_purgroupf4;
+  expose zsupplier_f4;
+}

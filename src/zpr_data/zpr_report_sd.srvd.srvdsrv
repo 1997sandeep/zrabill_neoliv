@@ -1,0 +1,4 @@
+@EndUserText.label: 'service def for pr data'
+define service ZPR_REPORT_SD {
+  expose ZPR_DATA_CDS;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "A Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Milestone"
+  },
+  "ui5AppDetails": {
+    "appId": "paymilestone"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_B6D5F4E45452EEEE5E07D5046CD5BCD667B10637_TM",
+    "semanticObject": "ZSOPAYMILESTONE",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_B6D5F4E45452EEEE5E07D5046CD5BCD667B10637_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Milestone"
+      }
+    }
+  ]
+}

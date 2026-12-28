@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Plant Address",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Plant Address"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmplantaddr.zmmplantaddr"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_02D9517868B5B406BFA33D293B0195BCEDC66D94_TM",
+    "semanticObject": "zsoplantaddrr",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_02D9517868B5B406BFA33D293B0195BCEDC66D94_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Plant Address",
+        "subtitle": "Maintain Plant Address"
+      }
+    }
+  ]
+}

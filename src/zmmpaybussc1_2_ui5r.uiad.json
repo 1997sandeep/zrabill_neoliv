@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Business Place Maintain",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Business Place Maintain"
+  },
+  "ui5AppDetails": {
+    "appId": "paybusscode1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_9D08AB9F19A0654CCF64DFBB66AC78E32054A6B7_TM",
+    "semanticObject": "ZSOPAYBUSS1",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_9D08AB9F19A0654CCF64DFBB66AC78E32054A6B7_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Business Place Maintain"
+      }
+    }
+  ]
+}

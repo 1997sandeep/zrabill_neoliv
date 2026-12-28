@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PR/PO to Pay report"
+  },
+  "ui5AppDetails": {
+    "appId": "prpopayrpt"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_04F4D41B232A8447CFB35E4D7D7D4A765B6DFECD_TM",
+    "semanticObject": "ZSOPRPOPAYRPT",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_04F4D41B232A8447CFB35E4D7D7D4A765B6DFECD_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PR/PO to Pay report"
+      }
+    }
+  ]
+}

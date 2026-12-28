@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "A Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA Bill Edit"
+  },
+  "ui5AppDetails": {
+    "appId": "com.swasik.raedite"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_56CCECF852FE8D7E655935FE5D5668CE68952EA6_TM",
+    "semanticObject": "ZSOMMRAEDITE",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_56CCECF852FE8D7E655935FE5D5668CE68952EA6_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA Bill Edit"
+      }
+    }
+  ]
+}

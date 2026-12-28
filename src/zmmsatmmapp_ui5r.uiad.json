@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PO Amendment form Output"
+  },
+  "ui5AppDetails": {
+    "appId": "satmmapp"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_82E8AD253BD792B351EFF6030B1865AC2FF84543_TM",
+    "semanticObject": "ZSOSATMMAPP",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_82E8AD253BD792B351EFF6030B1865AC2FF84543_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PO Amendment form Output"
+      }
+    }
+  ]
+}

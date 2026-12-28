@@ -1,0 +1,24 @@
+CLASS ztest_class_data DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+  INTERFACES : if_oo_adt_classrun.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS ZTEST_CLASS_DATA IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+DELETE FROM zmm_pay_mlstn WHERE ebeln = '4900000120'.
+if sy-subrc is INITIAL.
+commit work and wait.
+ENDIF.
+
+  ENDMETHOD.
+ENDCLASS.

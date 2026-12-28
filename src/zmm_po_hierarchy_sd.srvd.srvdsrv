@@ -1,0 +1,4 @@
+@EndUserText.label: 'PO Heirarchy'
+define service ZMM_PO_HIERARCHY_SD {
+  expose ZMM_PO_HIERARCHY_CDS;
+}

@@ -1,0 +1,31 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "temp for PO Trigger",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZPO_TRIGGER_CAT"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "P_COUNT",
+        "value": "200"
+      },
+      {
+        "name": "P_DESCR",
+        "value": "My Default Description"
+      },
+      {
+        "name": "P_SIMUL",
+        "value": "X"
+      },
+      {
+        "name": "S_ID",
+        "value": "4711"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Aging Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zpoageing"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_E88714E639F0633343ACA2F5A811B82A4C4C1431_TM",
+    "semanticObject": "zpoageing",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_E88714E639F0633343ACA2F5A811B82A4C4C1431_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Aging Report"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+@EndUserText: {
+  label: ' Definition for mainatain email id'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MAIN_EMAIL_CDS'
+  }
+}
+define service ZMAINTAIN_EMAILS_SD
+  provider contracts odata_v4_ui {
+  expose ZC_MAIN_EMAIL_CDS;
+}

@@ -1,0 +1,24 @@
+unmanaged implementation in class zbp_mm_bill_abstract_print unique;
+strict ( 2 );
+
+define behavior for ZMM_BILL_ABSTRACT_PRINT //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  field ( mandatory ) Rabillno, Ebeln;
+
+  create;
+  update;
+  delete;
+  mapping for ZMM_BILL_ABS_H
+    {
+      Rabillno  = ra_bill_no;
+      ebeln = Ebeln;
+      Plant = wekrs;
+      AdobeString = file_contents;
+      BillDate = bill_date;
+      PostingDate = post_date;
+    }
+}

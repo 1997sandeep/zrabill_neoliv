@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service For UI List'
+define service ZPO_MAT_REL_DATA {
+  expose ZPO_MAT_REL_DATA;
+}

@@ -1,0 +1,216 @@
+@Metadata.layer: #PARTNER
+@UI.headerInfo : {
+typeName: 'PR to Pay - Report',
+typeNamePlural: 'PR to Pay - Report'
+}
+annotate entity ZMM_PRPAY_REPORT
+    with 
+{
+    @UI.facet: [
+  {
+  id: 'idSelctionInformation',
+  type: #COLLECTION,
+  label: 'SelectionDetails',
+  position: 10
+  },
+  {
+  id: 'idPRPAY',
+  type: #IDENTIFICATION_REFERENCE,
+  label: 'PR2PAY',
+  position: 20,
+  parentId: 'idSelctionInformation',
+  targetQualifier: 'tqPRPAY'
+  }
+  ]
+
+  @UI.lineItem: [{ position: 10 }]
+  @UI.selectionField: [{ position: 10 }]
+  @UI.identification: [{ position: 10 }]
+  @EndUserText.label: 'Company Code'
+  CompanyCode;
+  @UI.lineItem: [{ position: 15 }]
+  @UI.selectionField: [{ position: 15 }]
+  @UI.identification: [{ position: 15 }]
+  @EndUserText.label: 'Plant'
+  Plant;
+  @UI.lineItem: [{ position: 30 }]
+  @UI.selectionField: [{ position: 30 }]
+  @UI.identification: [{ position: 30 }]
+  @EndUserText.label: 'Plant Name'
+  PlantName;
+  @UI.lineItem: [{ position: 35 }]
+  @UI.selectionField: [{ position: 40 }]
+  @UI.identification: [{ position: 35 }]
+  @EndUserText.label: 'PR no'
+  PurchaseRequisition;
+  
+    @UI.lineItem: [{ position: 38 }]
+  @UI.selectionField: [{ position: 50 }]
+  @UI.identification: [{ position: 38 }]
+  @EndUserText.label: 'Purchasing Group'
+PurchasingGroup;
+  @UI.lineItem: [{ position: 45 }]
+  @UI.identification: [{ position: 45 }]
+  @EndUserText.label: 'PR Item'
+  PurchaseRequisitionItem;
+  @UI.lineItem: [{ position: 50 }]
+  @UI.identification: [{ position: 50 }]
+  @EndUserText.label: 'PR type'
+  PurchaseRequisitionType;
+  @UI.lineItem: [{ position: 60 }]
+  @UI.identification: [{ position: 60 }]
+  @EndUserText.label: 'PR Created by'
+  CreatedByUser;
+  @UI.lineItem: [{ position: 65 }]
+  @UI.selectionField: [{ position: 30 }]
+  @UI.identification: [{ position: 65 }]
+  @EndUserText.label: 'PR Creation Date'
+  PurchaseReqnCreationDate;
+  @UI.lineItem: [{ position: 70 }]
+  @UI.identification: [{ position: 70 }]
+  @EndUserText.label: 'PR Release Date'
+  PurchaseRequisitionReleaseDate;
+  @UI.lineItem: [{ position: 75 }]
+  @UI.identification: [{ position: 75 }]
+  @EndUserText.label: 'Material Code'
+  Material;
+  @UI.lineItem: [{ position: 80 }]
+  @UI.identification: [{ position: 80 }]
+  @EndUserText.label: 'Asset Code'
+  AssetCode;
+  @UI.lineItem: [{ position: 85 }]
+  @UI.identification: [{ position: 85 }]
+  @EndUserText.label: 'Material Description'
+  PoItemDescp;
+  @UI.lineItem: [{ position: 90 }]
+  @UI.identification: [{ position: 90 }]
+  @EndUserText.label: 'Asset Descp'
+  AssetDescp;
+  @UI.lineItem: [{ position: 95 }]
+  @UI.identification: [{ position: 95 }]
+  @EndUserText.label: 'PR Qty'
+  OrderedQuantity;
+  @UI.lineItem: [{ position: 100 }]
+  @UI.identification: [{ position: 100 }]
+  @EndUserText.label: 'PR Unit'
+  BaseUnit;
+  @UI.lineItem: [{ position: 105 }]
+  @UI.identification: [{ position: 105 }]
+  @EndUserText.label: 'PO Number'
+  PurchasingDocument;
+  @UI.lineItem: [{ position: 110}]
+  @UI.identification: [{ position: 110 }]
+  @EndUserText.label: 'PO Item'
+  PurchasingDocumentItem;
+  @UI.lineItem: [{ position: 120 }]
+  @UI.identification: [{ position: 120 }]
+  @EndUserText.label: 'PO Document Type'
+  PoDocType;
+  @UI.lineItem: [{ position: 125 }]
+  @UI.identification: [{ position: 125 }]
+  @EndUserText.label: 'PO Created Date'
+  PoCreateDate;
+  @UI.lineItem: [{ position: 130 }]
+  @UI.identification: [{ position: 130 }]
+  @EndUserText.label: 'PO Created By'
+  PoCreatedBy;
+  @UI.lineItem: [{ position: 135 }]
+  @UI.identification: [{ position: 135 }]
+  @EndUserText.label: 'WBS Element'
+  WbsElement;
+  @UI.lineItem: [{ position: 140 }]
+  @UI.identification: [{ position: 140 }]
+  @EndUserText.label: 'PO Qty'
+  OrderQuantity;
+  @UI.lineItem: [{ position: 145 }]
+  @UI.identification: [{ position: 145 }]
+  @EndUserText.label: 'PO Rate/unit'
+  PoRate;
+  @UI.lineItem: [{ position: 150 }]
+  @UI.identification: [{ position: 150 }]
+  @EndUserText.label: 'PO Net Value'
+  PoNetAmt;
+  @UI.lineItem: [{ position: 155 }]
+  @UI.identification: [{ position: 155 }]
+  @EndUserText.label: 'PO Gross Amount'
+  PoGrossAmt;
+//  @UI.lineItem: [{ position: 160 }]
+//  @UI.identification: [{ position: 160 }]
+//  @EndUserText.label: 'GRN No'
+//  GrnNo;
+//  @UI.lineItem: [{ position: 165 }]
+//  @UI.identification: [{ position: 165 }]
+//  @EndUserText.label: 'GRN Date'
+//  GrnDate;
+//  @UI.lineItem: [{ position: 170 }]
+//  @UI.identification: [{ position: 170 }]
+//  @EndUserText.label: 'GRN Qty'
+//  GrnQty;
+//  @UI.lineItem: [{ position: 175 }]
+//  @UI.identification: [{ position: 175 }]
+//  @EndUserText.label: 'GRN Amount'
+//  GrnAmt;
+//  @UI.lineItem: [{ position: 180 }]
+//  @UI.identification: [{ position: 180 }]
+//  @EndUserText.label: 'SES No'
+//  SesNo;
+//  @UI.lineItem: [{ position: 185 }]
+//  @UI.identification: [{ position: 185 }]
+//  @EndUserText.label: 'RA Bill No'
+//  RaBillNo;
+  @UI.lineItem: [{ position: 190 }]
+  @UI.selectionField: [{ position: 60 }]
+  @UI.identification: [{ position: 190 }]
+  @EndUserText.label: 'Vendor'
+  Vendor;
+  @UI.lineItem: [{ position: 195 }]
+  @UI.identification: [{ position: 195 }]
+  @EndUserText.label: 'Vendor Name'
+  VendorName;
+//  @UI.lineItem: [{ position: 200 }]
+//  @UI.identification: [{ position: 200 }]
+//  @EndUserText.label: 'Invoice Amount'
+//  InvAmt;
+//  @UI.lineItem: [{ position: 205 }]
+//  @UI.identification: [{ position: 205 }]
+//  @EndUserText.label: 'Invoice Date'
+//  InvDate;
+//  @UI.lineItem: [{ position: 210 }]
+//  @UI.identification: [{ position: 210 }]
+//  @EndUserText.label: 'Posted Inv Doc no'
+//  InvDoc;
+  @UI.lineItem: [{ position: 215 }]
+  @UI.identification: [{ position: 215 }]
+  @EndUserText.label: 'Downpayment Amount'
+  DownpAmount;
+  @UI.lineItem: [{ position: 220 }]
+  @UI.identification: [{ position: 220 }]
+  @EndUserText.label: 'Downpayment UTR No'
+  DownpUTR;
+  @UI.lineItem: [{ position: 225 }]
+  @UI.identification: [{ position: 225 }]
+  @EndUserText.label: 'Downpayment Cheque'
+  DownpCheque;
+  @UI.lineItem: [{ position: 230 }]
+  @UI.identification: [{ position: 230 }]
+  @EndUserText.label: 'Downpayment Date'
+  DownpDate;
+  @UI.lineItem: [{ position: 235 }]
+  @UI.identification: [{ position: 235 }]
+  @EndUserText.label: 'Payment Amount'
+  PayAmt;
+  @UI.lineItem: [{ position: 245 }]
+  @UI.identification: [{ position: 245 }]
+  @EndUserText.label: 'Payment UTR'
+  PayUtr;
+  @UI.lineItem: [{ position: 250 }]
+  @UI.identification: [{ position: 250 }]
+  @EndUserText.label: 'Payment Cheque No'
+  PayCheque;
+  @UI.lineItem: [{ position: 255 }]
+  @UI.identification: [{ position: 255 }]
+  @EndUserText.label: 'Payment Date'
+  PayDate;
+ 
+    
+}

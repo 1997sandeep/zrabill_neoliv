@@ -1,0 +1,4 @@
+@EndUserText.label: 'service defination for RA Bill Sitc'
+define service ZRABILL_SITC_SD {
+  expose ZRABILL_SITC;
+}

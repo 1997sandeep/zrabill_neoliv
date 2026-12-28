@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Payment Abstract-Maintain Tax code",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Abstract-Maintain Tax code"
+  },
+  "ui5AppDetails": {
+    "appId": "zpayabstax.zmmpayabstax"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D120EAC33D2054FF30B8132350FC11F2C84F70C9_TM",
+    "semanticObject": "zsopayabstax",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D120EAC33D2054FF30B8132350FC11F2C84F70C9_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Abstract-Maintain Tax code",
+        "subtitle": "Payment Abstract-Maintain Tax code"
+      }
+    }
+  ]
+}

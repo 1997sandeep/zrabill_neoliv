@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "A Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Abstract"
+  },
+  "ui5AppDetails": {
+    "appId": "com.trac.paymentnew"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0876987BF8640DF2BD5318E416E80E39F3033197_TM",
+    "semanticObject": "ZSO_PAYMENTNEW",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0876987BF8640DF2BD5318E416E80E39F3033197_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Abstract"
+      }
+    }
+  ]
+}

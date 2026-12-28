@@ -1,0 +1,36 @@
+unmanaged implementation in class zbp_mm_scp_tnc_item unique;
+strict ( 1 );
+
+define behavior for ZMM_SCP_TNC_ITEM //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+  field ( mandatory : create )
+  purchaseorder,
+  purchaseorderitem;
+
+  //field ( readonly ) Purchaseorder, Purchaseorderitem;
+
+  create;
+  update;
+  delete;
+
+
+  mapping for zmmt_scp_tnc_i
+    {
+      Purchaseorder     = purchaseorder;
+      purchaseorderitem = purchaseorderitem;
+      Hierarchy_item    = hier_item;
+      Description       = description;
+      WoValue           = wo_value;
+      Taxcode           = taxcode;
+      Taxcodedescp      = taxcodedescp;
+      Taxvalue          = taxvalue;
+      Baserate          = baserate;
+      Paymilestone      = paymilestone;
+    }
+
+}

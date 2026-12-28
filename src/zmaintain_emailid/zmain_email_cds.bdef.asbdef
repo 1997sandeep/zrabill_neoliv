@@ -1,0 +1,56 @@
+managed implementation in class zbp_main_email_cds unique;
+strict ( 2 );
+with draft;
+define behavior for ZMAIN_EMAIL_CDS alias  zmainemailid
+persistent table ztbl_main_email
+draft table ztb_main_email_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+//etag master <field_name>
+{
+
+  field ( mandatory : create )
+   Werks,
+   AppLevel,
+  emailname;
+
+  field ( readonly )
+   LocalCreatedBy,
+   LocalCreatedAt,
+   LocalLastChangedBy,
+   LocalLastChangedAt,
+   LastChangedAt;
+
+  field ( readonly : update )
+   Werks,
+   AppLevel,
+   emailname;
+
+
+  create ;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ztbl_main_email
+  {
+  Werks = werks;
+  AppLevel = app_level;
+  Username = username ;
+  EmailId = email_id;
+  EmailName = email_name;
+  Ind = ind;
+  LocalCreatedBy = local_created_by;
+  LocalCreatedAt = local_created_at;
+  LocalLastChangedBy = local_last_changed_by;
+  LocalLastChangedAt = local_last_changed_at;
+  LastChangedAt = last_changed_at;
+  }
+
+}

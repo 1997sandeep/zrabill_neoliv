@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Defination for PO DATA'
+define service ZMM_PO_SRV_D {
+  expose ZPO_REL_DATA;
+  expose ZMM_PO_FILE_CDS;
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Payment Abstract-Line Master",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Abstract-Line Master"
+  },
+  "ui5AppDetails": {
+    "appId": "zpayabsline.zmmpayabsline"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C66D6DD09CEFA727B05CF6ED2B979E5B2F5CFD52_TM",
+    "semanticObject": "zsopayabsline",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C66D6DD09CEFA727B05CF6ED2B979E5B2F5CFD52_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Abstract-Line Master",
+        "subtitle": "Payment Abstract-Line Master"
+      }
+    }
+  ]
+}

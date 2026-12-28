@@ -1,0 +1,17 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "New Po Catlog",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZMM_PO_NEW"
+  },
+  "parameters": [
+    {
+      "name": "PO",
+      "mandatory": true
+    }
+  ]
+}

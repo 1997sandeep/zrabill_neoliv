@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "RA BILL & SITC REPORT",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA BILL & SITC REPORT"
+  },
+  "ui5AppDetails": {
+    "appId": "rabillsitcrpt"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6A9A0D7BFDF862CBB04E7196BE7589DC8E23B2E0_TM",
+    "semanticObject": "ZSORABILLSITCRPT",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6A9A0D7BFDF862CBB04E7196BE7589DC8E23B2E0_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA BILL & SITC REPORT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Plant'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Plant'
+annotate view ZC_MM_PLANT_ADDR with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Werk'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Werk'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Plant;
+  
+  @EndUserText.label: 'Houseno'
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Houseno;
+  
+  @EndUserText.label: 'Streetno1'
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Streetno1;
+  
+  @EndUserText.label: 'Streetno2'
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Streetno2;
+  
+  @EndUserText.label: 'Pincode'
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Pincode;
+  
+  @EndUserText.label: 'City'
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  City;
+  
+  @EndUserText.label: 'Region'
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Region;
+  
+  @EndUserText.label: 'Country'
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Country;
+  
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Created By'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Created By'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Localcreatedby;
+  
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Created On'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Created On'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Localcreatedat;
+  
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Changed By'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Changed By'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Locallastchangedby;
+  
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Changed On'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Changed On'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Locallastchangedat;
+  
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Changed On'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Changed On'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Lastchangedat;
+}

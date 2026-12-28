@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MM_PLANT_ADDR'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MM_PLANT_ADDR'
+  }
+}
+define service ZUI_MM_PLANT_ADDR_O4 provider contracts odata_v4_ui {
+  expose ZC_MM_PLANT_ADDR;
+}

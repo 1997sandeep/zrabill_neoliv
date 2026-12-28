@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>ZMM_PAY_MLSTN_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>Payment Milestone</DESCRIPTION>
+     <RESPONSIBLE>CB9980000010</RESPONSIBLE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>KZY</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>ZMM</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>ZMM_PAY_MLSTN_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <UI_APP_ID>ZMMPAYMILESTONE_UI5R</UI_APP_ID>
+    <SERVICE>
+     <item>
+      <REL_NAME>ZMM_PAY_MLSTN_SB                   0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZMM_PAY_MLSTN_EXT</APP_ID>
+      <SRVC_NAME>1513E3D0E46A234B44A882A46334A6</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <TEXT>Service Binding for Payment Milestone</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+     <item>
+      <REL_NAME>ZMM_SCP_TNC_SERV1                  0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZMM_PAY_MLSTN_EXT</APP_ID>
+      <SRVC_NAME>27E51C912EAAECF29A38089AF0B586</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZMMPAYMILESTONE_UI5R</UIAD_SRC>
+      <TEXT>Work Order T&amp;C Service Binding</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+    </SERVICE>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>

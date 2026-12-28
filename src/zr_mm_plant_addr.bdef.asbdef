@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_MM_PLANT_ADDR unique;
+strict ( 2 );
+with draft;
+define behavior for ZR_MM_PLANT_ADDR alias ZrMmPlantAddr
+persistent table ZMM_PLANT_ADDR
+draft table ZMM_PLANT_ADDR_D
+etag master Locallastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+
+{
+  field ( mandatory : create )
+   Plant;
+
+  field ( readonly )
+   Localcreatedby,
+   Localcreatedat,
+   Locallastchangedby,
+   Locallastchangedat,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZMM_PLANT_ADDR
+  {
+    Plant = plant;
+    Houseno = houseno;
+    Streetno1 = streetno1;
+    Streetno2 = streetno2;
+    Pincode = pincode;
+    City = city;
+    Region = region;
+    Country = country;
+    Localcreatedby = localcreatedby;
+    Localcreatedat = localcreatedat;
+    Locallastchangedby = locallastchangedby;
+    Locallastchangedat = locallastchangedat;
+    Lastchangedat = lastchangedat;
+  }
+}

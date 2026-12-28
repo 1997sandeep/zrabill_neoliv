@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Fiori App for RA Bill Advance",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA Bill Advance"
+  },
+  "ui5AppDetails": {
+    "appId": "com.radvance.radvance"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_763D7A1A796BE89131DA76436DA326AB88AD4C30_TM",
+    "semanticObject": "radvance",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_763D7A1A796BE89131DA76436DA326AB88AD4C30_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA Bill Advance",
+        "subtitle": "RA Bill Advance"
+      }
+    }
+  ]
+}

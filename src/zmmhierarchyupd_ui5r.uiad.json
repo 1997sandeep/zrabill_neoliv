@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Hierarchy upload",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Hierarchy upload"
+  },
+  "ui5AppDetails": {
+    "appId": "hierarchyupload"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_CD98CE0A65ADD4963DBD6C1AF874DABB9DC09C2E_TM",
+    "semanticObject": "ZSOHIERARCHYUPLD",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_CD98CE0A65ADD4963DBD6C1AF874DABB9DC09C2E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Hierarchy upload"
+      }
+    }
+  ]
+}

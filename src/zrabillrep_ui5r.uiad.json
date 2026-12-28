@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Payment Abstract Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment Abstract Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zrabilrep.zmmrabillreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A5F221BF4BA9F2295143D5D36FF2AD2A3CE578CA_TM",
+    "semanticObject": "zsorabillreport",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A5F221BF4BA9F2295143D5D36FF2AD2A3CE578CA_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment Abstract Report",
+        "subtitle": "Payment Abstract Report"
+      }
+    }
+  ]
+}

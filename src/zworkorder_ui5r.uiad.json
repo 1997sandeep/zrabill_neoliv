@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "A Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Work Order TNC"
+  },
+  "ui5AppDetails": {
+    "appId": "com.work.worktnc"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A941CB7E269D15C59CEC818C2353108EB347B43F_TM",
+    "semanticObject": "ZSOPOBUDGET",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A941CB7E269D15C59CEC818C2353108EB347B43F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Work Order TNC"
+      }
+    }
+  ]
+}

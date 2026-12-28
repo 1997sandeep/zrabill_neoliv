@@ -1,0 +1,43 @@
+unmanaged implementation in class zbp_po_aproval_cds unique;
+strict ( 1 );
+
+define behavior for ZPO_APROVAL_CDS //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+//field (mandatory : create)
+//Companycode,
+//Level1,
+//Plant;
+//
+//  field ( readonly : update)
+//  Companycode,
+//Level1,
+//Plant;
+
+
+  create ; //( authorization : global );
+  update;
+  delete;
+
+  mapping for ztbl_po_appr_up
+  {
+  Companycode = companycode;
+    Level1 = level1;
+    Plant = plant;
+    Email = email;
+    Grp = grp;
+    LocalCreatedAt = local_created_at;
+    LocalCreatedBy = local_created_by;
+    LocalLastChangedAt = local_last_changed_at;
+    LocalLastChangedBy = local_last_changed_by;
+    Type = type;
+    Userid = userid;
+
+
+  }
+
+  }

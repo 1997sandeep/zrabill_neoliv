@@ -1,0 +1,51 @@
+unmanaged implementation in class zbp_mm_bud_qty_cds unique ;
+strict ( 1 );
+
+define behavior for zmm_bud_qty_CDS alias zmmbudqtyCDS
+
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+field (mandatory : create)
+Zplant,
+Zmatgrp;
+
+field ( readonly : update)
+Zplant,
+Zmatgrp;
+
+//  create(precheck);
+  create;
+  update;
+  delete;
+
+  mapping for zmm_bud_qty
+  {
+
+  srno     = sr_no;
+  zplant    =  zplant;
+  zproject = zproject;
+//  zmcode    =   zmcode;
+//  zwbs  = zwbs;
+//  zmatcode  = zmatcode;
+//  zmatcode1  = zmatcode1;
+  zwbs1 = zwbs1;
+  zmatdesc  = zmatdesc;
+  zmatgrp   =  zmatgrp;
+  zmatgrpdesc = zmatgrpdesc;
+  zuom        = zuom ;
+  zdesqty     = zdesqty;
+//  zdesqtyrel  = zdesqtyrel;
+//  zexcess     = zexcess ;
+//  ztotqty     = ztotqty ;
+//  zexcessp   = zexcess_p;
+  zpurqty     = zpurqty ;
+  zbalqty     = zbalqty;
+  zerror_ind  = zerror_ind;
+  zmatcode_old = zmatcode_old ;
+  remark = remark;
+
+  }
+}

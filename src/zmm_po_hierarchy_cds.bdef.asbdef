@@ -1,0 +1,15 @@
+unmanaged implementation in class zbp_mm_po_hierarchy_cds unique;
+strict ( 2 );
+
+define behavior for ZMM_PO_HIERARCHY_CDS //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+  field ( readonly ) Po;
+
+}

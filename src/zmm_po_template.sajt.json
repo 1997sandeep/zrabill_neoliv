@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Po Version Template",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZMM_PO_CATLOG"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "PO",
+        "value": "4900000072"
+      }
+    ]
+  }
+}
